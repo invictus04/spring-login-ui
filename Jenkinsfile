@@ -9,7 +9,7 @@ pipeline {
     environment {
         APP_NAME       = "spring-login-ui"
         IMAGE_NAME     = "jarvis0411/spring-login-ui"
-        CONTAINER_PORT = "8082"
+        CONTAINER_PORT = "3000"
         HOST_PORT      = "8082"
     }
 
